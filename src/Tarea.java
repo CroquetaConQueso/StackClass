@@ -4,10 +4,15 @@ public abstract class Tarea {
     private int prioridad;
 
     public Tarea(String nombre, String descripcion, int prioridad) {
+        this.nombre = nombre; this.descripcion = descripcion; this.prioridad = prioridad;
     }
 
-    public abstract String getNombre();
+    public  String getNombre() {return nombre;}
+    public  String getDescripcion(){return descripcion;}
+    public  int getPrioridad(){return prioridad;}
 
-    public abstract String getDescripcion();
-    public abstract int getPrioridad();
+    @Override
+    public String toString() {
+        return nombre + " " + descripcion + " " + prioridad;
+    }
 }

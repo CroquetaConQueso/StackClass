@@ -23,6 +23,6 @@ public class Nodo {
 
     @Override
     public String toString() {
-        return tarea.getNombre()+" "+tarea.getDescripcion()+" "+tarea.getPrioridad();
+        return tarea.toString();
     }
 }

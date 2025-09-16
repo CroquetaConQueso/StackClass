@@ -8,8 +8,9 @@ public class Main {
         pila.Insertar(t1);
         pila.Insertar(t2);
 
+        System.out.println("Cafe");
+        pila.Muestra();
         pila.Eliminar(t2);
         pila.Muestra();
-
         }
     }

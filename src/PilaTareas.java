@@ -1,6 +1,3 @@
-import java.lang.reflect.Array;
-import java.util.ArrayList;
-
 public class PilaTareas {
     private Nodo top;
     //private final ArrayList<Tarea> laPilaTareas = new ArrayList<>();
@@ -13,8 +10,8 @@ public class PilaTareas {
 
     public void Insertar(Tarea t){
         Nodo nuevoNodo = new Nodo(t);
-        if(!Verificar()){
-            top = new Nodo(t);
+        if(Verificar()){
+            top = nuevoNodo;
         }else{
             nuevoNodo.setSiguiente(top);
             top = nuevoNodo;
@@ -22,7 +19,7 @@ public class PilaTareas {
     }
     //Elimina
     public void Eliminar(Tarea t){
-        if(!Verificar()){
+        if(Verificar()){
             System.out.println("La lista esta vacia");
         }else{
             top = top.getSiguiente();
@@ -30,7 +27,11 @@ public class PilaTareas {
     }
     //Muestra
     public void Muestra(){
-        System.out.println(top);
+        Nodo aux = top;
+        while(aux != null){
+            System.out.println(aux);
+            aux = aux.getSiguiente();
+        }
     }
     //Verifica
     public boolean Verificar(){
